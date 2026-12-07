@@ -299,4 +299,1062 @@
 
     .logo-canvas.bg-cream {
       background: var(--cream-card);
-      border: 2px solid
+      border: 2px solid var(--gold);
+      box-shadow: 0 18px 42px rgba(10, 77, 51, 0.12);
+    }
+
+    .logo-canvas.bg-green {
+      background: linear-gradient(160deg, var(--green-dark) 0%, var(--green-deep) 100%);
+      border: 2px solid var(--gold);
+      box-shadow: 0 18px 42px rgba(10, 77, 51, 0.22);
+    }
+
+    .logo-canvas.bg-transparent {
+      background:
+        linear-gradient(45deg, rgba(10, 77, 51, 0.06) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(10, 77, 51, 0.06) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(10, 77, 51, 0.06) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(10, 77, 51, 0.06) 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+      border: 1.5px dashed rgba(197, 150, 56, 0.65);
+    }
+
+    .logo-emblem-ring {
+      width: 96px;
+      height: 96px;
+      border-radius: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      border: 1.5px solid var(--gold);
+      background: rgba(197, 150, 56, 0.12);
+    }
+
+    .logo-title {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.3px;
+    }
+
+    .logo-tagline {
+      margin-top: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .logo-sub-pill {
+      margin-top: 12px;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(197, 150, 56, 0.55);
+    }
+
+    .logo-canvas.bg-cream .logo-title { color: var(--green-dark); }
+    .logo-canvas.bg-cream .logo-tagline { color: var(--green-accent); }
+    .logo-canvas.bg-cream .logo-sub-pill { color: var(--green-dark); background: rgba(197, 150, 56, 0.14); }
+
+    .logo-canvas.bg-green .logo-title { color: #FFFFFF; }
+    .logo-canvas.bg-green .logo-tagline { color: var(--gold-light); }
+    .logo-canvas.bg-green .logo-sub-pill { color: var(--gold-light); background: rgba(255, 255, 255, 0.08); }
+
+    .logo-canvas.bg-transparent .logo-title { color: var(--green-dark); }
+    .logo-canvas.bg-transparent .logo-tagline { color: var(--green-accent); }
+    .logo-canvas.bg-transparent .logo-sub-pill { color: var(--green-dark); background: rgba(255, 253, 248, 0.85); }
+
+    /* ==========================================
+       STUDY CARD PREVIEW (1080x1080 / 1350 / 1280x720)
+       ========================================== */
+    .study-card {
+      position: relative;
+      background: var(--cream-bg);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(10, 77, 51, 0.18);
+      flex-shrink: 0;
+    }
+
+    .study-card.size-square { width: 540px; height: 540px; }
+    .study-card.size-portrait { width: 540px; height: 675px; }
+    .study-card.size-slide { width: 640px; height: 360px; }
+
+    .card-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.055;
+      pointer-events: none;
+      background-image:
+        radial-gradient(var(--green-dark) 1px, transparent 1px),
+        radial-gradient(var(--gold) 1px, transparent 1px);
+      background-size: 26px 26px;
+      background-position: 0 0, 13px 13px;
+    }
+
+    .card-frame-outer {
+      position: absolute;
+      inset: 12px 12px 54px 12px;
+      border: 1.5px solid var(--gold-soft);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+
+    .card-frame-inner {
+      position: absolute;
+      inset: 17px 17px 59px 17px;
+      border: 1px solid rgba(10, 77, 51, 0.14);
+      border-radius: 10px;
+      pointer-events: none;
+    }
+
+    .lantern-left, .lantern-right {
+      position: absolute;
+      top: 0;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+    .lantern-left { left: 26px; width: 46px; }
+    .lantern-right { right: 26px; width: 46px; }
+    .size-slide .lantern-left, .size-slide .lantern-right { width: 34px; opacity: 0.7; }
+
+    .card-top {
+      position: relative;
+      z-index: 2;
+      padding: 24px 30px 8px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .size-slide .card-top { padding: 18px 28px 4px 28px; }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(250, 247, 240, 0.92);
+      padding-right: 8px;
+      border-radius: 10px;
+    }
+
+    .brand-logo-box {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: #FFFFFF;
+      border: 1px solid rgba(10, 77, 51, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .brand-logo-box img { width: 100%; height: 100%; object-fit: cover; }
+
+    .brand-name-text {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--green-dark);
+      line-height: 1.1;
+    }
+
+    .brand-sub-text {
+      font-size: 9px;
+      font-weight: 600;
+      color: var(--green-accent);
+      letter-spacing: 0.5px;
+      margin-top: 2px;
+    }
+
+    .category-pill {
+      background: linear-gradient(135deg, rgba(197, 150, 56, 0.18), rgba(197, 150, 56, 0.08));
+      border: 1px solid var(--gold);
+      color: var(--green-dark);
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .card-body {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      padding: 8px 36px 14px 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .size-slide .card-body { padding: 4px 40px 8px 40px; gap: 6px; }
+
+    .title-block { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+
+    .card-title-en {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--green-dark);
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+
+    .size-slide .card-title-en { font-size: 18px; }
+
+    .card-title-ur {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--green-accent);
+      direction: rtl;
+      line-height: 2;
+    }
+
+    .gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 58%;
+      margin: 2px 0;
+    }
+
+    .gold-divider span.line {
+      flex: 1;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .gold-divider span.diamond {
+      width: 7px;
+      height: 7px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      border-radius: 1px;
+    }
+
+    .arabic-box {
+      width: 100%;
+      background: rgba(255, 253, 248, 0.88);
+      border: 1px solid rgba(197, 150, 56, 0.28);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+
+    .size-slide .arabic-box { padding: 8px 16px; }
+
+    .arabic-text {
+      font-family: 'Amiri', serif;
+      font-weight: 700;
+      color: var(--green-dark);
+      direction: rtl;
+      unicode-bidi: isolate;
+      line-height: 2.05;
+      letter-spacing: 0 !important;
+      word-spacing: 2px;
+    }
+
+    .translit-text {
+      font-size: 12.5px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--green-accent);
+      line-height: 1.45;
+      max-width: 94%;
+    }
+
+    .trans-en-text {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.5;
+      max-width: 94%;
+    }
+
+    .trans-ur-text {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      font-size: 13px;
+      color: #334155;
+      direction: rtl;
+      line-height: 2.05;
+      max-width: 94%;
+    }
+
+    .hidden-block { display: none !important; }
+
+    .card-footer {
+      position: relative;
+      z-index: 2;
+      height: 44px;
+      background: linear-gradient(90deg, var(--green-deep) 0%, var(--green-dark) 50%, var(--green-deep) 100%);
+      border-top: 2px solid var(--gold);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .footer-contact { display: flex; align-items: center; gap: 6px; }
+    .footer-tag { color: var(--gold-light); font-size: 10.5px; font-weight: 700; letter-spacing: 0.6px; }
+
+    /* ==========================================
+       SYLLABUS PACK GRID
+       ========================================== */
+    .syllabus-header {
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .syllabus-header h2 { font-size: 18px; font-weight: 800; color: var(--green-dark); }
+    .syllabus-header p { font-size: 12.5px; color: var(--muted); }
+
+    .syllabus-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .preset-tile {
+      background: var(--cream-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 6px 18px rgba(10, 77, 51, 0.05);
+    }
+
+    .preset-tile-badge {
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--green-dark);
+      background: rgba(197, 150, 56, 0.16);
+      border: 1px solid rgba(197, 150, 56, 0.45);
+      padding: 3px 9px;
+      border-radius: 999px;
+      display: inline-block;
+      width: fit-content;
+    }
+
+    .preset-tile h3 { font-size: 15px; font-weight: 800; color: var(--green-dark); margin-top: 6px; }
+    .preset-tile-ar {
+      font-family: 'Amiri', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      direction: rtl;
+      text-align: right;
+      line-height: 1.8;
+    }
+
+    @media print {
+      .studio-topbar, .control-sidebar, .stage-note { display: none !important; }
+      body { background: #FFFFFF !important; }
+      .studio-main, .stage-panel { padding: 0 !important; background: #FFFFFF !important; border: none !important; }
+      .study-card { box-shadow: none !important; margin: 0 auto !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="studio-topbar">
+    <div class="studio-brand">
+      <div class="studio-brand-badge">RQA</div>
+      <div>
+        <h1 id="topbarAcademyName">Raza Quran Academy Studio</h1>
+        <p>Royal Green • Warm Cream • Royal Gold</p>
+      </div>
+    </div>
+
+    <nav class="studio-tabs" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="tab-logo">1. Brand &amp; Logo Maker</button>
+      <button type="button" class="tab-btn" data-tab="tab-card">2. Study Card Studio</button>
+      <button type="button" class="tab-btn" data-tab="tab-syllabus">3. Syllabus Pack</button>
+    </nav>
+  </header>
+
+  <main class="studio-main">
+
+    <!-- ==========================================
+         TAB 1: BRAND & LOGO MAKER
+         ========================================== -->
+    <section id="tab-logo" class="view-panel active">
+      <div class="two-col-grid">
+        <aside class="control-sidebar">
+          <div class="box-card">
+            <div class="box-title">Logo Identity &amp; Style</div>
+
+            <div>
+              <label class="field-label" for="logoAcademyName">Academy Title</label>
+              <input id="logoAcademyName" type="text" value="Raza Quran Academy" />
+            </div>
+
+            <div>
+              <label class="field-label" for="logoTagline">Tagline</label>
+              <input id="logoTagline" type="text" value="Learn • Recite • Grow" />
+            </div>
+
+            <div class="row-2">
+              <div>
+                <label class="field-label" for="logoEmblemSelect">Emblem Mark</label>
+                <select id="logoEmblemSelect">
+                  <option value="mihrab">Mihrab + Quran</option>
+                  <option value="crescent">Crescent + Star</option>
+                  <option value="monogram">Gold Monogram</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="logoBgSelect">Background</label>
+                <select id="logoBgSelect">
+                  <option value="bg-cream">Warm Cream</option>
+                  <option value="bg-green">Royal Green</option>
+                  <option value="bg-transparent">Transparent</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label" for="logoBadgeText">Sub-Badge (Optional)</label>
+              <input id="logoBadgeText" type="text" value="ONLINE QURAN ACADEMY" />
+            </div>
+          </div>
+
+          <div class="box-card">
+            <div class="box-title">Export &amp; Card Sync</div>
+            <div class="btn-group">
+              <button id="btnDownloadLogoPng" type="button" class="btn btn-green">Download Logo PNG</button>
+              <button id="btnSyncLogoToCards" type="button" class="btn btn-gold">Apply to Cards</button>
+            </div>
+            <div id="logoStatus" class="status-msg"></div>
+          </div>
+        </aside>
+
+        <div class="stage-panel">
+          <div id="logoCanvas" class="logo-canvas bg-cream">
+            <div id="logoEmblemRing" class="logo-emblem-ring"></div>
+            <div id="logoPreviewName" class="logo-title">Raza Quran Academy</div>
+            <div id="logoPreviewTagline" class="logo-tagline">Learn • Recite • Grow</div>
+            <div id="logoPreviewBadge" class="logo-sub-pill">ONLINE QURAN ACADEMY</div>
+          </div>
+          <p class="stage-note">
+            <strong>Apply to Cards</strong> dabane se yeh logo `localStorage` mein save ho kar seedha <strong>Study Card Studio</strong> ke har card par lag jayega.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         TAB 2: STUDY CARD STUDIO
+         ========================================== -->
+    <section id="tab-card" class="view-panel">
+      <div class="two-col-grid">
+        <aside class="control-sidebar">
+          <div class="box-card">
+            <div class="box-title">Card Size &amp; Display</div>
+            <div class="row-2">
+              <div>
+                <label class="field-label" for="cardSizeSelect">Format</label>
+                <select id="cardSizeSelect">
+                  <option value="size-square">Square (1080×1080)</option>
+                  <option value="size-portrait">Portrait (1080×1350)</option>
+                  <option value="size-slide">Slide (1280×720)</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="presetSelect">Quick Preset</label>
+                <select id="presetSelect"></select>
+              </div>
+            </div>
+
+            <div class="slider-row">
+              <span>Arabic Size: <strong id="arabicSizeVal">30px</strong></span>
+              <input id="arabicSizeSlider" type="range" min="20" max="46" value="30" />
+            </div>
+
+            <div class="toggle-row">
+              <label><input id="chkUrduTitle" type="checkbox" checked /> Urdu Title</label>
+              <label><input id="chkTranslit" type="checkbox" checked /> Transliteration</label>
+              <label><input id="chkEnTrans" type="checkbox" checked /> English</label>
+              <label><input id="chkUrTrans" type="checkbox" /> Urdu Trans.</label>
+            </div>
+          </div>
+
+          <div class="box-card">
+            <div class="box-title">Card Content</div>
+            <div class="row-2">
+              <div>
+                <label class="field-label" for="inputBadge">Top Badge</label>
+                <input id="inputBadge" type="text" value="SIX KALMAS • #01" />
+              </div>
+              <div>
+                <label class="field-label" for="inputTitleEn">English Title</label>
+                <input id="inputTitleEn" type="text" value="1st Kalma — Tayyibah" />
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label" for="inputTitleUr">Urdu Title</label>
+              <input id="inputTitleUr" type="text" dir="rtl" value="پہلا کلمہ طیب" />
+            </div>
+
+            <div>
+              <label class="field-label" for="inputArabic">Arabic Text</label>
+              <textarea id="inputArabic" class="rtl-input" rows="3"></textarea>
+            </div>
+
+            <div>
+              <label class="field-label" for="inputTranslit">Transliteration</label>
+              <textarea id="inputTranslit" rows="2"></textarea>
+            </div>
+
+            <div>
+              <label class="field-label" for="inputEnTrans">English Translation</label>
+              <textarea id="inputEnTrans" rows="2"></textarea>
+            </div>
+
+            <div>
+              <label class="field-label" for="inputUrTrans">Urdu Translation</label>
+              <textarea id="inputUrTrans" class="urdu-input" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="box-card">
+            <div class="box-title">Footer &amp; Logo</div>
+            <div class="row-2">
+              <div>
+                <label class="field-label" for="inputPhone">WhatsApp</label>
+                <input id="inputPhone" type="text" value="+92 334 7733821" />
+              </div>
+              <div>
+                <label class="field-label" for="inputFooterRight">Footer Tag</label>
+                <input id="inputFooterRight" type="text" value="ONLINE QURAN CLASSES" />
+              </div>
+            </div>
+            <div style="display:flex; gap:8px; align-items:center;">
+              <input id="inputLogoFile" type="file" accept="image/*" style="font-size:11px; flex:1;" />
+              <button id="btnResetCardLogo" type="button" class="btn btn-outline">Default</button>
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <button id="btnDownloadCardPng" type="button" class="btn btn-green">Download HD PNG</button>
+            <button id="btnPrintPdf" type="button" class="btn btn-gold">Save PDF / Print</button>
+          </div>
+          <div id="cardStatus" class="status-msg"></div>
+        </aside>
+
+        <div class="stage-panel">
+          <div id="studyCard" class="study-card size-square">
+            <div class="card-bg-pattern"></div>
+            <div class="card-frame-outer"></div>
+            <div class="card-frame-inner"></div>
+
+            <svg class="lantern-left" viewBox="0 0 60 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="30" y1="0" x2="30" y2="28" stroke="#C59638" stroke-width="1.8"/>
+              <circle cx="30" cy="31" r="3.5" stroke="#C59638" stroke-width="1.6"/>
+              <path d="M18 44C18 37 23 34 30 34C37 34 42 37 42 44H18Z" fill="#C59638" fill-opacity="0.2" stroke="#C59638" stroke-width="1.6"/>
+              <rect x="17" y="44" width="26" height="36" rx="4" fill="#FFFDF8" stroke="#C59638" stroke-width="1.6"/>
+              <path d="M24 44V80M36 44V80" stroke="#C59638" stroke-width="1.2" stroke-opacity="0.7"/>
+              <path d="M26 67C26 61 30 56 30 56C30 56 34 61 34 67C34 70 32.2 72 30 72C27.8 72 26 70 26 67Z" fill="#C59638" fill-opacity="0.55"/>
+              <path d="M20 80H40L35 90H25L20 80Z" fill="#C59638" fill-opacity="0.22" stroke="#C59638" stroke-width="1.6"/>
+              <circle cx="30" cy="95" r="2.5" fill="#C59638"/>
+            </svg>
+
+            <svg class="lantern-right" viewBox="0 0 60 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="30" y1="0" x2="30" y2="22" stroke="#C59638" stroke-width="1.8"/>
+              <circle cx="30" cy="25" r="3.5" stroke="#C59638" stroke-width="1.6"/>
+              <path d="M18 38C18 31 23 28 30 28C37 28 42 31 42 38H18Z" fill="#C59638" fill-opacity="0.2" stroke="#C59638" stroke-width="1.6"/>
+              <rect x="17" y="38" width="26" height="36" rx="4" fill="#FFFDF8" stroke="#C59638" stroke-width="1.6"/>
+              <path d="M24 38V74M36 38V74" stroke="#C59638" stroke-width="1.2" stroke-opacity="0.7"/>
+              <path d="M26 61C26 55 30 50 30 50C30 50 34 55 34 61C34 64 32.2 66 30 66C27.8 66 26 64 26 61Z" fill="#C59638" fill-opacity="0.55"/>
+              <path d="M20 74H40L35 84H25L20 74Z" fill="#C59638" fill-opacity="0.22" stroke="#C59638" stroke-width="1.6"/>
+              <circle cx="30" cy="89" r="2.5" fill="#C59638"/>
+            </svg>
+
+            <div class="card-top">
+              <div class="brand-lockup">
+                <div class="brand-logo-box">
+                  <img id="cardLogoImg" src="" alt="Logo" style="display:none;" />
+                  <div id="cardDefaultEmblem" style="display:flex; align-items:center; justify-content:center;"></div>
+                </div>
+                <div>
+                  <div id="cardAcademyName" class="brand-name-text">Raza Quran Academy</div>
+                  <div id="cardTagline" class="brand-sub-text">Learn • Recite • Grow</div>
+                </div>
+              </div>
+              <div id="cardBadge" class="category-pill">SIX KALMAS • #01</div>
+            </div>
+
+            <div class="card-body">
+              <div class="title-block">
+                <h2 id="cardTitleEn" class="card-title-en">1st Kalma — Tayyibah</h2>
+                <div id="cardTitleUr" class="card-title-ur">پہلا کلمہ طیب</div>
+              </div>
+
+              <div class="gold-divider">
+                <span class="line"></span>
+                <span class="diamond"></span>
+                <span class="line"></span>
+              </div>
+
+              <div class="arabic-box">
+                <div id="cardArabic" class="arabic-text" lang="ar" dir="rtl" style="font-size: 30px;"></div>
+              </div>
+
+              <div id="cardTranslit" class="translit-text"></div>
+              <div id="cardEnTrans" class="trans-en-text"></div>
+              <div id="cardUrTrans" class="trans-ur-text hidden-block" lang="ur" dir="rtl"></div>
+            </div>
+
+            <div class="card-footer">
+              <div class="footer-contact">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#86EFAC" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 6.46 17.5 2 12.04 2ZM17.85 16.06C17.61 16.74 16.43 17.37 15.86 17.46C15.35 17.54 14.69 17.57 13.97 17.34C13.53 17.2 12.97 17.01 12.25 16.7C9.22 15.39 7.25 12.32 7.1 12.12C6.95 11.92 5.87 10.48 5.87 9C5.87 7.52 6.65 6.79 6.93 6.49C7.21 6.19 7.54 6.11 7.75 6.11H8.34C8.53 6.11 8.79 6.04 9.04 6.64C9.3 7.26 9.91 8.76 9.99 8.92C10.07 9.08 10.12 9.27 10.02 9.47C9.92 9.67 9.87 9.8 9.72 9.98C9.57 10.16 9.4 10.38 9.27 10.51C9.12 10.66 8.96 10.82 9.14 11.13C9.32 11.44 9.94 12.45 10.86 13.27C12.05 14.33 13.05 14.66 13.36 14.81C13.67 14.96 13.85 14.94 14.03 14.73C14.21 14.52 14.81 13.82 15.02 13.51C15.23 13.2 15.44 13.25 15.72 13.35C16 13.45 17.5 14.19 17.81 14.34C18.12 14.5 18.32 14.57 18.4 14.7C18.48 14.83 18.48 15.46 17.85 16.06Z"/>
+                </svg>
+                <span id="cardPhone">+92 334 7733821</span>
+              </div>
+              <div id="cardFooterRight" class="footer-tag">ONLINE QURAN CLASSES</div>
+            </div>
+          </div>
+
+          <p class="stage-note">
+            Lambi duas ya kalmas ke liye <strong>Portrait (1080×1350)</strong> aur Arabic Size slider use karo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         TAB 3: SYLLABUS PACK
+         ========================================== -->
+    <section id="tab-syllabus" class="view-panel">
+      <div class="syllabus-header">
+        <div>
+          <h2>Raza Quran Academy Syllabus Pack</h2>
+          <p>Kisi bhi item par <strong>Load in Studio</strong> dabao — card khud bhar kar open ho jayega.</p>
+        </div>
+      </div>
+      <div id="syllabusGrid" class="syllabus-grid"></div>
+    </section>
+
+  </main>
+
+  <script>
+    const SYLLABUS_ITEMS = {
+      kalma1: {
+        badge: 'SIX KALMAS • #01',
+        titleEn: '1st Kalma — Tayyibah',
+        titleUr: 'پہلا کلمہ طیب',
+        arabic: 'لَا إِلٰهَ إِلَّا اللّٰهُ مُحَمَّدٌ رَّسُوْلُ اللّٰهِ',
+        translit: 'Laa ilaaha illallaahu Muhammadur Rasoolullaah.',
+        enTrans: 'There is none worthy of worship except Allah, and Muhammad (ﷺ) is the Messenger of Allah.',
+        urTrans: 'اللہ کے سوا کوئی عبادت کے لائق نہیں، محمد ﷺ اللہ کے رسول ہیں۔',
+        size: 32
+      },
+      kalma2: {
+        badge: 'SIX KALMAS • #02',
+        titleEn: '2nd Kalma — Shahadah',
+        titleUr: 'دوسرا کلمہ شہادت',
+        arabic: 'أَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ',
+        translit: "Ash-hadu an laa ilaaha illallaahu wahdahoo laa shareeka lah, wa ash-hadu anna Muhammadan 'abduhoo wa rasooluh.",
+        enTrans: 'I bear witness that there is none worthy of worship except Allah, alone without partner, and I bear witness that Muhammad (ﷺ) is His servant and Messenger.',
+        urTrans: 'میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں وہ اکیلا ہے اس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں۔',
+        size: 27
+      },
+      eating: {
+        badge: 'DAILY DUA • #01',
+        titleEn: 'Prayer After Eating',
+        titleUr: 'کھانے کے بعد کی دعا',
+        arabic: 'اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مِنَ الْمُسْلِمِيْنَ',
+        translit: "Alhamdu lillaahil-ladhee at'amanaa wa saqaanaa wa ja'alanaa minal-muslimeen.",
+        enTrans: 'All praise is due to Allah who has given us food and drink, and made us Muslims.',
+        urTrans: 'تمام تعریفیں اللہ کے لیے ہیں جس نے ہمیں کھلایا اور پلایا اور ہمیں مسلمانوں میں سے بنایا۔',
+        size: 29
+      },
+      knowledge: {
+        badge: 'DAILY DUA • #02',
+        titleEn: 'Dua for Increase in Knowledge',
+        titleUr: 'علم میں اضافے کی دعا',
+        arabic: 'رَبِّ زِدْنِيْ عِلْمًا',
+        translit: "Rabbi zidnee 'ilmaa.",
+        enTrans: 'My Lord, increase me in knowledge.',
+        urTrans: 'اے میرے رب! میرے علم میں اضافہ فرما۔',
+        size: 40
+      },
+      sleeping: {
+        badge: 'DAILY DUA • #03',
+        titleEn: 'Dua Before Sleeping',
+        titleUr: 'سونے سے پہلے کی دعا',
+        arabic: 'اَللّٰهُمَّ بِاسْمِكَ أَمُوْتُ وَأَحْيَا',
+        translit: 'Allaahumma bismika amootu wa ahyaa.',
+        enTrans: 'O Allah, in Your name I die and I live.',
+        urTrans: 'اے اللہ! تیرے ہی نام کے ساتھ میں مرتا ہوں اور جیتا ہوں۔',
+        size: 34
+      },
+      waking: {
+        badge: 'DAILY DUA • #04',
+        titleEn: 'Dua Upon Waking Up',
+        titleUr: 'نیند سے بیدار ہونے کی دعا',
+        arabic: 'اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ',
+        translit: "Alhamdu lillaahil-ladhee ahyaanaa ba'da maa amaatanaa wa ilayhin-nushoor.",
+        enTrans: 'All praise is for Allah who gave us life after having caused us to die, and to Him is the return.',
+        urTrans: 'سب تعریف اللہ کے لیے ہے جس نے ہمیں مارنے (سلانے) کے بعد زندہ کیا اور اسی کی طرف لوٹ کر جانا ہے۔',
+        size: 28
+      }
+    };
+
+    const STORE_KEY = 'rqa_studio_v1';
+
+    function getEmblemSvg(type, size = 48) {
+      if (type === 'crescent') {
+        return `<svg width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M40 14C29 14 20 23 20 34C20 45 29 54 40 54C44 54 48 52.7 51 50.5C43.5 50.2 37.5 44 37.5 36.2C37.5 28.4 43.5 22.2 51 21.9C48 19.7 44 14 40 14Z" fill="#0E8A55"/>
+          <polygon points="48,14 49.8,18.2 54.3,18.6 50.9,21.5 51.9,26 48,23.6 44.1,26 45.1,21.5 41.7,18.6 46.2,18.2" fill="#C59638"/>
+        </svg>`;
+      }
+      if (type === 'monogram') {
+        return `<div style="font-weight:800; font-size:${Math.round(size * 0.42)}px; color:#0A4D33; letter-spacing:1px;">RQA</div>`;
+      }
+      return `<svg width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 10C24 18 18 24 18 33C18 38 20 42 24 44H40C44 42 46 38 46 33C46 24 40 18 32 10Z" fill="#0A4D33"/>
+        <circle cx="32" cy="24" r="3" fill="#C59638"/>
+        <path d="M12 46C18 44 26 45 32 50C38 45 46 44 52 46V53C46 51 38 52 32 56C26 52 18 51 12 53V46Z" fill="#0E8A55"/>
+      </svg>`;
+    }
+
+    const els = {
+      tabs: document.querySelectorAll('.tab-btn'),
+      panels: document.querySelectorAll('.view-panel'),
+      topbarName: document.getElementById('topbarAcademyName'),
+      // Logo maker
+      logoName: document.getElementById('logoAcademyName'),
+      logoTagline: document.getElementById('logoTagline'),
+      logoEmblemSelect: document.getElementById('logoEmblemSelect'),
+      logoBgSelect: document.getElementById('logoBgSelect'),
+      logoBadgeText: document.getElementById('logoBadgeText'),
+      logoCanvas: document.getElementById('logoCanvas'),
+      logoEmblemRing: document.getElementById('logoEmblemRing'),
+      logoPreviewName: document.getElementById('logoPreviewName'),
+      logoPreviewTagline: document.getElementById('logoPreviewTagline'),
+      logoPreviewBadge: document.getElementById('logoPreviewBadge'),
+      btnDownloadLogoPng: document.getElementById('btnDownloadLogoPng'),
+      btnSyncLogoToCards: document.getElementById('btnSyncLogoToCards'),
+      logoStatus: document.getElementById('logoStatus'),
+      // Card studio
+      sizeSelect: document.getElementById('cardSizeSelect'),
+      presetSelect: document.getElementById('presetSelect'),
+      arabicSlider: document.getElementById('arabicSizeSlider'),
+      arabicSizeVal: document.getElementById('arabicSizeVal'),
+      chkUrduTitle: document.getElementById('chkUrduTitle'),
+      chkTranslit: document.getElementById('chkTranslit'),
+      chkEnTrans: document.getElementById('chkEnTrans'),
+      chkUrTrans: document.getElementById('chkUrTrans'),
+      inputBadge: document.getElementById('inputBadge'),
+      inputTitleEn: document.getElementById('inputTitleEn'),
+      inputTitleUr: document.getElementById('inputTitleUr'),
+      inputArabic: document.getElementById('inputArabic'),
+      inputTranslit: document.getElementById('inputTranslit'),
+      inputEnTrans: document.getElementById('inputEnTrans'),
+      inputUrTrans: document.getElementById('inputUrTrans'),
+      inputPhone: document.getElementById('inputPhone'),
+      inputFooterRight: document.getElementById('inputFooterRight'),
+      inputLogoFile: document.getElementById('inputLogoFile'),
+      btnResetCardLogo: document.getElementById('btnResetCardLogo'),
+      btnDownloadCardPng: document.getElementById('btnDownloadCardPng'),
+      btnPrintPdf: document.getElementById('btnPrintPdf'),
+      cardStatus: document.getElementById('cardStatus'),
+      studyCard: document.getElementById('studyCard'),
+      cardLogoImg: document.getElementById('cardLogoImg'),
+      cardDefaultEmblem: document.getElementById('cardDefaultEmblem'),
+      cardAcademyName: document.getElementById('cardAcademyName'),
+      cardTagline: document.getElementById('cardTagline'),
+      cardBadge: document.getElementById('cardBadge'),
+      cardTitleEn: document.getElementById('cardTitleEn'),
+      cardTitleUr: document.getElementById('cardTitleUr'),
+      cardArabic: document.getElementById('cardArabic'),
+      cardTranslit: document.getElementById('cardTranslit'),
+      cardEnTrans: document.getElementById('cardEnTrans'),
+      cardUrTrans: document.getElementById('cardUrTrans'),
+      cardPhone: document.getElementById('cardPhone'),
+      cardFooterRight: document.getElementById('cardFooterRight'),
+      syllabusGrid: document.getElementById('syllabusGrid')
+    };
+
+    let customUploadedLogoDataUrl = '';
+
+    function switchTab(tabId) {
+      els.tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === tabId));
+      els.panels.forEach(p => p.classList.toggle('active', p.id === tabId));
+    }
+
+    els.tabs.forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+
+    function syncLogoPreview() {
+      const name = els.logoName.value.trim() || 'Raza Quran Academy';
+      const tag = els.logoTagline.value.trim();
+      const badge = els.logoBadgeText.value.trim();
+      const emblem = els.logoEmblemSelect.value;
+      const bg = els.logoBgSelect.value;
+
+      els.logoCanvas.className = 'logo-canvas ' + bg;
+      els.logoEmblemRing.innerHTML = getEmblemSvg(emblem, 52);
+      els.logoPreviewName.textContent = name;
+      els.logoPreviewTagline.textContent = tag;
+      els.logoPreviewBadge.textContent = badge;
+      els.logoPreviewBadge.style.display = badge ? 'inline-block' : 'none';
+
+      els.topbarName.textContent = name + ' Studio';
+      els.cardAcademyName.textContent = name;
+      els.cardTagline.textContent = tag;
+
+      if (!customUploadedLogoDataUrl) {
+        els.cardDefaultEmblem.innerHTML = getEmblemSvg(emblem, 24);
+      }
+    }
+
+    function applyCardLogoImage(dataUrl) {
+      customUploadedLogoDataUrl = dataUrl || '';
+      if (customUploadedLogoDataUrl) {
+        els.cardLogoImg.src = customUploadedLogoDataUrl;
+        els.cardLogoImg.style.display = 'block';
+        els.cardDefaultEmblem.style.display = 'none';
+      } else {
+        els.cardLogoImg.src = '';
+        els.cardLogoImg.style.display = 'none';
+        els.cardDefaultEmblem.style.display = 'flex';
+        els.cardDefaultEmblem.innerHTML = getEmblemSvg(els.logoEmblemSelect.value, 24);
+      }
+    }
+
+    function saveStudioState() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify({
+          logoName: els.logoName.value,
+          logoTagline: els.logoTagline.value,
+          logoEmblem: els.logoEmblemSelect.value,
+          logoBg: els.logoBgSelect.value,
+          logoBadge: els.logoBadgeText.value,
+          phone: els.inputPhone.value,
+          footerRight: els.inputFooterRight.value,
+          uploadedLogo: customUploadedLogoDataUrl
+        }));
+      } catch {}
+    }
+
+    function loadStudioState() {
+      try {
+        const s = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+        if (s.logoName) els.logoName.value = s.logoName;
+        if (s.logoTagline) els.logoTagline.value = s.logoTagline;
+        if (s.logoEmblem) els.logoEmblemSelect.value = s.logoEmblem;
+        if (s.logoBg) els.logoBgSelect.value = s.logoBg;
+        if (s.logoBadge !== undefined) els.logoBadgeText.value = s.logoBadge;
+        if (s.phone) els.inputPhone.value = s.phone;
+        if (s.footerRight) els.inputFooterRight.value = s.footerRight;
+        if (s.uploadedLogo) applyCardLogoImage(s.uploadedLogo);
+      } catch {}
+    }
+
+    function syncCardPreview() {
+      els.studyCard.className = 'study-card ' + els.sizeSelect.value;
+      els.cardBadge.textContent = els.inputBadge.value.trim() || 'SYLLABUS';
+      els.cardTitleEn.textContent = els.inputTitleEn.value.trim();
+      els.cardTitleUr.textContent = els.inputTitleUr.value.trim();
+      els.cardArabic.textContent = els.inputArabic.value.trim();
+      els.cardTranslit.textContent = els.inputTranslit.value.trim();
+      els.cardEnTrans.textContent = els.inputEnTrans.value.trim();
+      els.cardUrTrans.textContent = els.inputUrTrans.value.trim();
+      els.cardPhone.textContent = els.inputPhone.value.trim();
+      els.cardFooterRight.textContent = els.inputFooterRight.value.trim();
+
+      els.cardArabic.style.fontSize = els.arabicSlider.value + 'px';
+      els.arabicSizeVal.textContent = els.arabicSlider.value + 'px';
+
+      els.cardTitleUr.classList.toggle('hidden-block', !els.chkUrduTitle.checked || !els.inputTitleUr.value.trim());
+      els.cardTranslit.classList.toggle('hidden-block', !els.chkTranslit.checked || !els.inputTranslit.value.trim());
+      els.cardEnTrans.classList.toggle('hidden-block', !els.chkEnTrans.checked || !els.inputEnTrans.value.trim());
+      els.cardUrTrans.classList.toggle('hidden-block', !els.chkUrTrans.checked || !els.inputUrTrans.value.trim());
+    }
+
+    function loadPresetIntoCard(key) {
+      const item = SYLLABUS_ITEMS[key];
+      if (!item) return;
+      els.presetSelect.value = key;
+      els.inputBadge.value = item.badge;
+      els.inputTitleEn.value = item.titleEn;
+      els.inputTitleUr.value = item.titleUr;
+      els.inputArabic.value = item.arabic;
+      els.inputTranslit.value = item.translit;
+      els.inputEnTrans.value = item.enTrans;
+      els.inputUrTrans.value = item.urTrans;
+      els.arabicSlider.value = item.size;
+      syncCardPreview();
+    }
+
+    function populatePresetsUI() {
+      els.presetSelect.innerHTML = '';
+      els.syllabusGrid.innerHTML = '';
+
+      Object.entries(SYLLABUS_ITEMS).forEach(([key, item]) => {
+        const opt = document.createElement('option');
+        opt.value = key;
+        opt.textContent = item.titleEn;
+        els.presetSelect.appendChild(opt);
+
+        const tile = document.createElement('div');
+        tile.className = 'preset-tile';
+        tile.innerHTML = `
+          <div>
+            <span class="preset-tile-badge">${item.badge}</span>
+            <h3>${item.titleEn}</h3>
+            <div class="preset-tile-ar">${item.arabic}</div>
+          </div>
+          <button type="button" class="btn btn-green">Load in Studio</button>
+        `;
+        tile.querySelector('button').addEventListener('click', () => {
+          loadPresetIntoCard(key);
+          switchTab('tab-card');
+        });
+        els.syllabusGrid.appendChild(tile);
+      });
+    }
+
+    async function exportPng(targetEl, filename, statusEl, bgColor) {
+      if (typeof htmlToImage === 'undefined') {
+        statusEl.textContent = 'PNG library load nahi hui, Save PDF use karein.';
+        return;
+      }
+      statusEl.textContent = 'Rendering HD PNG...';
+      try {
+        await document.fonts.ready;
+        const opts = { pixelRatio: 2, cacheBust: true };
+        if (bgColor) opts.backgroundColor = bgColor;
+        const dataUrl = await htmlToImage.toPng(targetEl, opts);
+        const a = document.createElement('a');
+        a.download = filename;
+        a.href = dataUrl;
+        a.click();
+        statusEl.textContent = 'HD PNG downloaded!';
+      } catch (err) {
+        console.error(err);
+        statusEl.textContent = 'PNG export error — Save PDF use karein.';
+      }
+    }
+
+    // Logo listeners
+    [els.logoName, els.logoTagline, els.logoEmblemSelect, els.logoBgSelect, els.logoBadgeText].forEach(el => {
+      el.addEventListener('input', () => {
+        syncLogoPreview();
+        saveStudioState();
+      });
+      el.addEventListener('change', () => {
+        syncLogoPreview();
+        saveStudioState();
+      });
+    });
+
+    els.btnSyncLogoToCards.addEventListener('click', async () => {
+      if (typeof htmlToImage === 'undefined') return;
+      els.logoStatus.textContent = 'Syncing logo to cards...';
+      try {
+        await document.fonts.ready;
+        const bg = els.logoBgSelect.value === 'bg-transparent'
+          ? undefined
+          : (els.logoBgSelect.value === 'bg-green' ? '#0A4D33' : '#FFFDF8');
+        const dataUrl = await htmlToImage.toPng(els.logoCanvas, { pixelRatio: 2, backgroundColor: bg });
+        applyCardLogoImage(dataUrl);
+        saveStudioState();
+        els.logoStatus.textContent = 'Logo applied to all cards!';
+      } catch {
+        els.logoStatus.textContent = 'Sync failed.';
+      }
+    });
+
+    els.btnDownloadLogoPng.addEventListener('click', () => {
+      const bg = els.logoBgSelect.value === 'bg-transparent'
+        ? undefined
+        : (els.logoBgSelect.value === 'bg-green' ? '#0A4D33' : '#FFFDF8');
+      exportPng(els.logoCanvas, 'raza-quran-academy-logo.png', els.logoStatus, bg);
+    });
+
+    // Card listeners
+    [
+      els.sizeSelect, els.arabicSlider,
+      els.chkUrduTitle, els.chkTranslit, els.chkEnTrans, els.chkUrTrans,
+      els.inputBadge, els.inputTitleEn, els.inputTitleUr,
+      els.inputArabic, els.inputTranslit, els.inputEnTrans, els.inputUrTrans
+    ].forEach(el => el.addEventListener('input', syncCardPreview));
+
+    [els.inputPhone, els.inputFooterRight].forEach(el => {
+      el.addEventListener('input', () => {
+        syncCardPreview();
+        saveStudioState();
+      });
+    });
+
+    els.presetSelect.addEventListener('change', (e) => loadPresetIntoCard(e.target.value));
+
+    els.inputLogoFile.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        applyCardLogoImage(String(ev.target.result));
+        saveStudioState();
+        els.cardStatus.textContent = 'Custom logo applied!';
+      };
+      reader.readAsDataURL(file);
+    });
+
+    els.btnResetCardLogo.addEventListener('click', () => {
+      els.inputLogoFile.value = '';
+      applyCardLogoImage('');
+      saveStudioState();
+      els.cardStatus.textContent = 'Reset to emblem mark.';
+    });
+
+    els.btnDownloadCardPng.addEventListener('click', () => {
+      const slug = (els.inputTitleEn.value || 'study-card')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+      exportPng(els.studyCard, `rqa-${slug || 'card'}.png`, els.cardStatus, '#FAF7F0');
+    });
+
+    els.btnPrintPdf.addEventListener('click', () => {
+      switchTab('tab-card');
+      window.print();
+    });
+
+    // Init
+    populatePresetsUI();
+    loadStudioState();
+    syncLogoPreview();
+    loadPresetIntoCard('kalma1');
+  </script>
+</body>
+</html>
